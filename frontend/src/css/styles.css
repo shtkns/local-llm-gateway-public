@@ -1,0 +1,13 @@
+/* ルート余白をなくし、表示領域の変化で上下が切れないよう min-height を使う */
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100dvh;
+}
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}
